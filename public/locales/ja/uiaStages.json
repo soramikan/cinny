@@ -1,0 +1,34 @@
+{
+  "emailLabel": "メール",
+  "sendVerificationEmail": "確認メールを送信",
+  "cancel": "キャンセル",
+  "sendingVerificationEmail": "確認メールを送信中...",
+  "verifyEmailTitle": "メールを確認",
+  "failedToSendVerificationEmail": "確認メールリクエストを送信できませんでした。",
+  "verificationRequestSentTitle": "確認リクエストを送信しました",
+  "checkEmailAndValidate": "続行する前にメール \"{{email}}\" を確認して検証してください。",
+  "continue": "続行",
+  "provideEmailTitle": "メールを入力",
+  "provideEmailMessage": "確認リクエストを送信するメールを入力してください。",
+
+  "accountPasswordTitle": "アカウントパスワード",
+  "passwordAuthDescription": "この操作を実行するには、アカウントパスワードを入力して認証する必要があります。",
+  "passwordLabel": "パスワード",
+  "invalidPassword": "無効なパスワードです！",
+
+  "invalidDataTitle": "無効なデータ",
+  "invalidRecaptchaData": "ReCAPTCHA を続行するための有効なデータが見つかりません。",
+  "recaptchaPrompt": "続行するには下のボックスにチェックを入れてください。",
+
+  "ssoLoginTitle": "SSO ログイン",
+  "ssoAuthDescription": "この操作を実行するには、SSO ログインで認証する必要があります。",
+  "continueWithSso": "SSO で続行",
+
+  "retry": "再試行",
+  "termsSubmitFailed": "利用規約への同意を送信できませんでした。",
+  "failedToRegister": "登録できませんでした。",
+  "registrationTokenTitle": "登録トークン",
+  "registrationTokenLabel": "登録トークン",
+  "invalidRegistrationToken": "入力された登録トークンは無効です。",
+  "registrationTokenPrompt": "ホームサーバー管理者から提供された登録トークンを送信してください。"
+}

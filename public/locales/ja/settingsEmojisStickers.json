@@ -1,0 +1,24 @@
+{
+  "title": "絵文字とステッカー",
+  "defaultPackHeader": "デフォルトパック",
+  "view": "表示",
+
+  "roomPacksHeader": "ルームパック",
+  "save": "保存",
+  "close": "閉じる",
+  "selectAll": "すべて選択",
+  "unselectAll": "すべて選択解除",
+  "unknown": "不明",
+  "noPacksTitle": "パックなし",
+  "noPacksSubtitle": "ルームのパックはここに表示されます。パックがあるルームはまだありません。",
+
+  "favoritePacksHeader": "お気に入りパック",
+  "selectPackTitle": "パックを選択",
+  "selectPackDescription": "すべてのルームで使用する絵文字とステッカーのパックをルームから選択します。",
+  "select": "選択",
+
+  "failedToApplyChanges": "変更を適用できませんでした！もう一度お試しください。",
+  "changesSavedApplyWhenReady": "変更を保存しました！準備ができたら適用してください。",
+  "reset": "リセット",
+  "applyChanges": "変更を適用"
+}

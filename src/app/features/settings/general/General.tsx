@@ -143,20 +143,31 @@ function SelectTheme({ disabled }: { disabled?: boolean }) {
 const languageLabels = {
   en: 'English',
   ru: 'Русский',
+  ja: '日本語',
 } as const;
 
 type LanguageId = keyof typeof languageLabels;
+
+const resolveLanguageId = (languageSetting: string | undefined): LanguageId => {
+  const supportedLanguages = Object.keys(languageLabels) as LanguageId[];
+
+  if (supportedLanguages.includes(languageSetting as LanguageId)) {
+    return languageSetting as LanguageId;
+  }
+
+  if (supportedLanguages.includes(i18n.language as LanguageId)) {
+    return i18n.language as LanguageId;
+  }
+
+  return 'en';
+};
 
 function SelectLanguage() {
   const [languageSetting, setLanguageSetting] = useSetting(settingsAtom, 'language');
   const [menuCords, setMenuCords] = useState<RectCords>();
 
   const supportedLanguages = Object.keys(languageLabels) as LanguageId[];
-  const selectedLanguage: LanguageId = supportedLanguages.includes(languageSetting as LanguageId)
-    ? (languageSetting as LanguageId)
-    : supportedLanguages.includes(i18n.language as LanguageId)
-      ? (i18n.language as LanguageId)
-      : 'en';
+  const selectedLanguage = resolveLanguageId(languageSetting);
 
   const handleMenu: MouseEventHandler<HTMLButtonElement> = (evt) => {
     setMenuCords(evt.currentTarget.getBoundingClientRect());
@@ -165,7 +176,7 @@ function SelectLanguage() {
   const handleSelect = (lng: LanguageId) => {
     setLanguageSetting(lng);
     React.startTransition(() => {
-      void i18n.changeLanguage(lng);
+      i18n.changeLanguage(lng);
     });
     setMenuCords(undefined);
   };
@@ -447,7 +458,10 @@ function Appearance() {
       </SequenceCard>
 
       <SequenceCard className={SequenceCardStyle} variant="SurfaceVariant" direction="Column">
-        <SettingTile title={t('pageZoomTitle', { defaultValue: 'Page Zoom' })} after={<PageZoomInput />} />
+        <SettingTile
+          title={t('pageZoomTitle', { defaultValue: 'Page Zoom' })}
+          after={<PageZoomInput />}
+        />
       </SequenceCard>
     </Box>
   );
@@ -859,7 +873,8 @@ function Editor() {
         <SettingTile
           title={t('hideActivityTitle', { defaultValue: 'Hide Typing & Read Receipts' })}
           description={t('hideActivityDescription', {
-            defaultValue: 'Turn off both typing status and read receipts to keep your activity private.',
+            defaultValue:
+              'Turn off both typing status and read receipts to keep your activity private.',
           })}
           after={<Switch variant="Primary" value={hideActivity} onChange={setHideActivity} />}
         />

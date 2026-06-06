@@ -1,0 +1,44 @@
+{
+  "inboxTitle": "受信トレイ",
+  "notificationsNavLabel": "通知",
+  "invitesNavLabel": "招待",
+
+  "invitesTitle": "招待",
+  "filterLabel": "フィルター",
+  "encryptedBadge": "暗号化済み",
+  "directMessageBadge": "ダイレクトメッセージ",
+  "spaceBadge": "スペース",
+  "decline": "辞退",
+  "accept": "承諾",
+  "fromLabel": "送信元:",
+  "reasonLabel": "理由:",
+
+  "primaryTab": "プライマリ",
+  "publicTab": "パブリック",
+  "spamTab": "スパム",
+
+  "noInvitesTitle": "招待はありません",
+  "noInvitesKnownSubtitle": "同じルームにいる相手から招待が送られると、ここに表示されます。",
+  "noInvitesUnknownSubtitle": "参加しているルーム外のユーザーからの招待はここに表示されます。",
+
+  "declineAll": "すべて辞退",
+
+  "spamInvitesTitle": "{{count}} 件のスパム招待",
+  "spamInvitesSubtitle": "以下の招待の一部には有害なコンテンツが含まれているか、BAN されたユーザーから送信されている可能性があります。",
+  "reportAll": "すべて報告",
+  "blockAll": "すべてブロック",
+  "hideAll": "すべて非表示",
+  "viewAll": "すべて表示",
+  "noSpamInvitesTitle": "スパム招待はありません",
+  "noSpamInvitesSubtitle": "スパムとして検出された招待がここに表示されます。",
+  "spamInviteReportReason": "スパム招待",
+
+  "notificationsTitle": "通知メッセージ",
+  "allNotificationsFilter": "すべての通知",
+  "highlightedFilter": "ハイライト",
+  "scrollToTop": "一番上へスクロール",
+  "markAsRead": "既読にする",
+  "open": "開く",
+  "noNotificationsTitle": "通知はありません",
+  "noNotificationsSubtitle": "表示できる新しい通知はまだありません。"
+}

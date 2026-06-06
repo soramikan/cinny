@@ -1,0 +1,16 @@
+{
+  "markAsRead": "既読にする",
+  "invite": "招待",
+  "copyLink": "リンクをコピー",
+  "spaceSettings": "スペース設定",
+  "eventTimeline": "イベントタイムライン",
+  "leaveSpace": "スペースを退出",
+  "lobbyNav": "ロビー",
+  "messageSearchNav": "メッセージ検索",
+  "roomsCategoryTitle": "ルーム",
+  "spaceUpgradedTitle": "スペースがアップグレードされました",
+  "spaceUpgradedDescription": "このスペースは置き換えられ、現在はアクティブではありません。",
+  "failedToJoinReplacementSpace": "置き換え先のスペースに参加できませんでした！",
+  "openNewSpace": "新しいスペースを開く",
+  "joinNewSpace": "新しいスペースに参加"
+}

@@ -1,0 +1,15 @@
+{
+  "addSpaceTooltip": "スペースを追加",
+  "createSpaceTitle": "スペースを作成",
+  "createSpaceDescription": "コミュニティのためのスペースを作成します。",
+  "joinWithAddressTitle": "アドレスで参加",
+  "joinWithAddressDescription": "既存のコミュニティに参加します。",
+  "homeTooltip": "ホーム",
+  "directMessagesTooltip": "ダイレクトメッセージ",
+  "exploreCommunityTooltip": "コミュニティを探索",
+  "searchTooltip": "検索",
+  "userSettingsTooltip": "ユーザー設定",
+  "inboxTooltip": "受信箱",
+  "unverifiedDeviceTooltip": "未検証のデバイス",
+  "unverifiedDevicesTooltip": "未検証のデバイス"
+}

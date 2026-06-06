@@ -1,0 +1,23 @@
+{
+  "leaveRoomTitle": "ルームを退出",
+  "leaveRoomConfirm": "このルームから退出してもよろしいですか？",
+  "failedToLeaveRoom": "ルームから退出できませんでした！",
+  "leaving": "退出中...",
+  "leave": "退出",
+
+  "leaveSpaceTitle": "スペースを退出",
+  "leaveSpaceConfirm": "このスペースから退出してもよろしいですか？",
+  "failedToLeaveSpace": "スペースから退出できませんでした！",
+
+  "inviteTitle": "招待",
+  "userIdLabel": "ユーザーID",
+  "userIdPlaceholder": "@username:server",
+  "reasonOptionalLabel": "理由（任意）",
+  "open": "開く",
+
+  "joinWithAddressTitle": "アドレスで参加",
+  "joinWithAddressHelp": "コミュニティに参加するには公開アドレスを入力します。アドレスの例:",
+  "addressLabel": "アドレス",
+  "addressPlaceholder": "#community:server",
+  "invalidAddress": "無効なアドレス"
+}

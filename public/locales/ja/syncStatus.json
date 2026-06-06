@@ -1,0 +1,5 @@
+{
+  "connecting": "接続中...",
+  "connectionLostReconnecting": "接続が切れました！再接続中...",
+  "connectionLost": "接続が切れました！"
+}

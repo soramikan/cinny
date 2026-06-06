@@ -5,20 +5,22 @@ import { initReactI18next } from 'react-i18next';
 import dayjs from 'dayjs';
 import 'dayjs/locale/en';
 import 'dayjs/locale/ru';
+import 'dayjs/locale/ja';
 import { trimTrailingSlash } from './utils/common';
 import { getSettings, setSettings } from './state/settings';
 
-const supportedLngs = ['en', 'ru'] as const;
+const supportedLngs = ['en', 'ru', 'ja'] as const;
 const DEFAULT_LNG = 'en';
 const DEFAULT_NS = 'roomCommon';
-const normalizeLng = (lng: string | undefined): (typeof supportedLngs)[number] =>
-  supportedLngs.includes(lng as (typeof supportedLngs)[number])
-    ? (lng as (typeof supportedLngs)[number])
+const normalizeLng = (lng: string | undefined): typeof supportedLngs[number] =>
+  supportedLngs.includes(lng as typeof supportedLngs[number])
+    ? (lng as typeof supportedLngs[number])
     : DEFAULT_LNG;
 
 const initialSavedLng = getSettings().language;
 const initialLng =
-  typeof initialSavedLng === 'string' && supportedLngs.includes(initialSavedLng as (typeof supportedLngs)[number])
+  typeof initialSavedLng === 'string' &&
+  supportedLngs.includes(initialSavedLng as typeof supportedLngs[number])
     ? initialSavedLng
     : undefined;
 

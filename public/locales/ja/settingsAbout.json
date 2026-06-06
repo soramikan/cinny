@@ -1,0 +1,14 @@
+{
+  "title": "このアプリについて",
+  "logoAlt": "Cinny ロゴ",
+  "appName": "Cinny",
+  "appVersion": "v4.11.1",
+  "tagline": "もうひとつの Matrix クライアント。",
+  "sourceCode": "ソースコード",
+  "support": "サポート",
+  "optionsHeader": "オプション",
+  "clearCacheReloadTitle": "キャッシュをクリアして再読み込み",
+  "clearCacheReloadDescription": "ローカルに保存されたすべてのデータをクリアし、サーバーから再読み込みします。",
+  "clearCacheButton": "キャッシュをクリア",
+  "creditsHeader": "クレジット"
+}

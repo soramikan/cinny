@@ -1,0 +1,16 @@
+{
+  "access": "アクセス",
+  "name": "名前",
+  "topicOptional": "トピック（任意）",
+  "options": "オプション",
+  "advancedOptions": "詳細オプション",
+  "knockToJoin": "ノックして参加",
+  "knockToJoinSpaceDescription": "誰でもこのスペースへの参加リクエストを送信できます。",
+  "allowFederation": "フェデレーションを許可",
+  "allowFederationDescription": "他のサーバーのユーザーが参加できます。",
+  "serverRateLimitedMinutes": "サーバーによりリクエストが {{minutes}} 分間レート制限されています！",
+  "create": "作成",
+  "newSpaceTitle": "新しいスペース",
+  "createSpaceTitle": "スペースを作成",
+  "createSpaceHeroSubtitle": "コミュニティのためのスペースを作成します。"
+}

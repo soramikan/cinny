@@ -1,0 +1,19 @@
+{
+  "bold": "太字",
+  "italic": "斜体",
+  "underline": "下線",
+  "strikeThrough": "取り消し線",
+  "inlineCode": "インラインコード",
+  "spoiler": "スポイラー",
+  "blockQuote": "引用ブロック",
+  "blockCode": "コードブロック",
+  "orderedList": "番号付きリスト",
+  "unorderedList": "箇条書きリスト",
+  "heading1": "見出し 1",
+  "heading2": "見出し 2",
+  "heading3": "見出し 3",
+  "exit": "終了",
+  "exitFormatting": "書式設定を終了",
+  "enableMarkdown": "Markdown を有効にする",
+  "disableMarkdown": "Markdown を無効にする"
+}

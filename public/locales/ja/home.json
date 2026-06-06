@@ -1,0 +1,14 @@
+{
+  "homeTitle": "ホーム",
+  "noRoomsTitle": "ルームなし",
+  "noRoomsDescription": "まだルームがありません。",
+  "createRoomButton": "ルームを作成",
+  "exploreCommunityRoomsButton": "コミュニティルームを探索",
+  "createRoomNavItem": "ルームを作成",
+  "joinWithAddressNavItem": "アドレスで参加",
+  "messageSearchNavItem": "メッセージ検索",
+  "messageSearchTitle": "メッセージ検索",
+  "roomsCategoryTitle": "ルーム",
+  "createRoomTitle": "ルームを作成",
+  "createRoomSubtitle": "リアルタイム会話のためのルームを作成します。"
+}

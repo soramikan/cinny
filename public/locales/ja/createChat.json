@@ -1,0 +1,14 @@
+{
+  "userId": "ユーザーID",
+  "userIdPlaceholder": "@username:server",
+  "validUserIdRequired": "有効なユーザーIDを入力してください。",
+  "options": "オプション",
+  "endToEndEncryption": "エンドツーエンド暗号化",
+  "encryptionIrreversible": "この機能を有効にすると、ルーム作成後に無効にできません。",
+  "serverRateLimitedMinutes": "サーバーによりリクエストが {{minutes}} 分間レート制限されています！",
+  "create": "作成",
+  "createChatTitle": "チャットを作成",
+  "createChatHeroSubtitle": "ユーザーIDを入力して、プライベートな暗号化チャットを開始します。",
+  "directMessagesTitle": "ダイレクトメッセージ",
+  "chatsCategoryTitle": "チャット"
+}

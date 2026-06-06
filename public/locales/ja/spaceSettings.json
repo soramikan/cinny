@@ -1,0 +1,33 @@
+{
+  "general": "一般",
+  "members": "メンバー",
+  "permissions": "権限",
+  "emojisAndStickers": "絵文字とステッカー",
+  "developerTools": "開発者ツール",
+
+  "groupManage": "管理",
+  "manageSpaceRooms": "スペースのルームを管理",
+  "messageEvents": "メッセージイベント",
+
+  "groupModeration": "モデレーション",
+  "invite": "招待",
+  "kick": "キック",
+  "ban": "BAN",
+
+  "groupSpaceOverview": "スペース概要",
+  "spaceAvatar": "スペースのアバター",
+  "spaceName": "スペース名",
+  "spaceTopic": "スペースのトピック",
+
+  "groupSettings": "設定",
+  "changeSpaceAccess": "スペースのアクセスを変更",
+  "publishAddress": "アドレスを公開",
+  "changeAllPermission": "すべての権限を変更",
+  "editPowerLevels": "権限レベルを編集",
+  "upgradeSpace": "スペースをアップグレード",
+  "otherSettings": "その他の設定",
+
+  "groupOther": "その他",
+  "manageEmojisStickers": "絵文字とステッカーを管理",
+  "changeServerAcls": "サーバー ACL を変更"
+}

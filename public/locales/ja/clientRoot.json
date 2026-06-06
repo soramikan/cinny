@@ -1,0 +1,6 @@
+{
+  "heatingUp": "準備中",
+  "clearCacheAndReload": "キャッシュをクリアして再読み込み",
+  "failedToLoad": "読み込めませんでした。{{message}}",
+  "failedToStart": "開始できませんでした。{{message}}"
+}

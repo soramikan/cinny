@@ -1,0 +1,48 @@
+{
+  "title": "通知",
+  "systemHeader": "システム",
+  "desktopNotificationsTitle": "デスクトップ通知",
+  "desktopNotificationsDescription": "メッセージが届いたときにデスクトップ通知を表示します。",
+  "permissionBlocked": "通知権限がブロックされています。ブラウザのアドレスバーから通知権限を許可してください。",
+  "notificationsNotSupported": "このシステムでは通知がサポートされていません。",
+  "enable": "有効化",
+  "notificationSoundTitle": "通知音",
+  "notificationSoundDescription": "新しいメッセージが届いたときに音を再生します。",
+
+  "emailNotificationTitle": "メール通知",
+  "emailNotificationsDisplayName": "メール通知",
+  "noEmailAttached": "このアカウントにはメールアドレスが登録されていません。",
+  "sendToEmail": "メール (\"{{email}}\") に通知を送信します。",
+  "unexpectedError": "予期しないエラーです！",
+  "sendToEmailGeneric": "メールに通知を送信します。",
+
+  "allMessagesHeader": "すべてのメッセージ",
+  "badgeLabel": "バッジ:",
+  "oneToOneChats": "1対1のチャット",
+  "oneToOneChatsEncrypted": "1対1のチャット (暗号化)",
+  "rooms": "ルーム",
+  "roomsEncrypted": "ルーム (暗号化)",
+
+  "specialMessagesHeader": "特別なメッセージ",
+  "mentionUserId": "ユーザー ID へのメンション (\"{{userId}}\")",
+  "containsDisplayName": "表示名{{suffix}}を含む",
+  "containsUsername": "ユーザー名 (\"{{username}}\") を含む",
+  "mentionRoom": "@room へのメンション",
+  "containsRoom": "@room を含む",
+
+  "keywordMessagesHeader": "キーワードメッセージ",
+  "selectKeywordTitle": "キーワードを選択",
+  "selectKeywordDescription": "指定したキーワードを含むメッセージに対する通知設定を行います。",
+  "save": "保存",
+
+  "blockMessagesHeader": "メッセージのブロック",
+  "blockMessagesMoved": "このオプションは「アカウント > ユーザーをブロック」セクションに移動しました。",
+
+  "modeOff": "無効化",
+  "modeNotifySilent": "サイレント通知",
+  "modeNotifyLoud": "音ありで通知",
+  "roomNotifyModeDefault": "デフォルト",
+  "roomNotifyModeAllMessages": "すべてのメッセージ",
+  "roomNotifyModeMentionKeywords": "メンションとキーワード",
+  "roomNotifyModeMute": "ミュート"
+}

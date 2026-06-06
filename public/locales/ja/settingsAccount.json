@@ -1,0 +1,23 @@
+{
+  "profileHeader": "プロフィール",
+  "avatarLabel": "アバター",
+  "upload": "アップロード",
+  "remove": "削除",
+  "removeAvatarTitle": "アバターを削除",
+  "removeAvatarConfirm": "プロフィールアバターを削除してもよろしいですか？",
+  "displayNameLabel": "表示名",
+  "save": "保存",
+
+  "matrixIdHeader": "Matrix ID",
+  "copy": "コピー",
+
+  "blockedUsersHeader": "ブロック中のユーザー",
+  "selectUserTitle": "ユーザーを選択",
+  "selectUserDescription": "ユーザーIDを追加して、そのユーザーからのメッセージや招待を受け取らないようにします。",
+  "block": "ブロック",
+  "usersHeader": "ユーザー",
+
+  "contactInformationHeader": "連絡先情報",
+  "emailAddressTitle": "メールアドレス",
+  "emailAddressDescription": "アカウントに紐付けられたメールアドレスです。"
+}
